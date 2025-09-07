@@ -16,6 +16,7 @@ export const useMockMovieData = () => {
           id: movieNumber,
           title: `Movie Title ${movieNumber}`,
           rating: (4.0 + Math.random()).toFixed(1) + '/5',
+          type: Math.random() < 0.5 ? 'Movie' : 'Series',
           wideBannerImg: `/banner-wide/${movieNumber}.png`,
           bannerImg: `/banner/${movieNumber}.png`,
           isNewEpisode: Math.random() < 0.5,

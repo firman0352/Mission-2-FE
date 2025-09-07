@@ -2,6 +2,7 @@ import { Routes, Route, Navigate } from "react-router";
 import Login from "./pages/auth/login.jsx";
 import Register from "./pages/auth/Register.jsx";
 import Home from "./pages/home/Home.jsx";
+import MyList from "./pages/my-list/MyList.jsx";
 import "./App.css";
 
 const App = () => {
@@ -11,6 +12,7 @@ const App = () => {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
+        <Route path="/my-list" element={<MyList />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </>
