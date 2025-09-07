@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { Link } from "react-router";
-import { useAuthContext } from "../../../components/AuthProvider";
+import { useAuthContext } from "../AuthProvider";
 
 const Header = () => {
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
